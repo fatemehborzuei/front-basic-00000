@@ -1,0 +1,24 @@
+div{
+text-align: center;
+background-color: rgb(64, 119, 119);
+width: 200px;
+height: 200px;
+border-width: 20px;
+border: rgb(0, 250, 208);
+}
+div2{
+text-align: center;
+background-color: rgb(27, 114, 110);
+width: 200px;
+height: 200px;
+border-width: 20px;
+border: #2fd4be;
+}
+button{
+height: 40px;
+color: aqua;
+background: hsl(0, 0%, 0%);
+border: cyan;
+border-radius: 5px;
+margin-top: 20px;
+}
